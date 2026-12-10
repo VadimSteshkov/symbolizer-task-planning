@@ -1,0 +1,51 @@
+{
+  "run_dir": "C:\\FH Wien\\MAI\\3-Semester\\Robotics in AI\\Projects\\symbolizer-task-planning\\results\\vlm\\grounding_eval\\20261210T023935Z_live_k5_n25",
+  "timestamp_utc": "2026-12-10T02:55:33Z",
+  "result_type": "vlm_benchmark",
+  "grounding": "live",
+  "model": "gemini-3.1-flash-lite",
+  "num_examples": 5,
+  "n_samples": 25,
+  "n_scored": 24,
+  "n_failed": 1,
+  "vlm_calls": 74,
+  "upstream_commit": "2295f356c1f210bc63604053b253810cb714b963",
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "upstream_metric": {
+    "objects": {
+      "avg_accuracy": 0.9833333333333334,
+      "avg_precision": 0.9833333333333334,
+      "avg_recall": 0.9833333333333334,
+      "avg_f1": 0.9814814814814815
+    },
+    "predicates": {
+      "avg_accuracy": 0.9803240740740741,
+      "avg_precision": 0.9828869047619048,
+      "avg_recall": 0.9803240740740741,
+      "avg_f1": 0.9811085972850678,
+      "avg_permutation_percentage": 0.0
+    },
+    "goal": {
+      "avg_accuracy": 0.9666666666666667,
+      "avg_precision": 1.0,
+      "avg_recall": 0.9666666666666667,
+      "avg_f1": 0.9791666666666666,
+      "avg_permutation_percentage": 0.0
+    }
+  },
+  "strict_f1": {
+    "predicates": 0.9811085972850679,
+    "goal": 0.9791666666666666
+  },
+  "reference": {
+    "source": "upstream README (states it matches the paper)",
+    "model": "Gemini 3.1 Flash-Lite",
+    "objects": 0.98,
+    "predicates": 0.98,
+    "goal": 0.96
+  },
+  "note": "Mean over successfully grounded samples (upstream aggregation); failed samples are listed in per_sample.csv and counted in n_failed. Single run: indicative only."
+}

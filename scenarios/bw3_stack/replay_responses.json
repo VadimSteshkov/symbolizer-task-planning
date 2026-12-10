@@ -1,0 +1,43 @@
+{
+  "provenance": "HAND-AUTHORED FIXTURE - not produced by any VLM. Written by the project team to exercise the upstream SYMBOLIZER grounding code path (prompt + schema construction, pydantic validation, JSON parsing) offline. Results obtained with this file are development results, never VLM benchmark results.",
+  "model": null,
+  "created": "2026-12-09",
+  "responses": [
+    {
+      "stage": "objects",
+      "observation_id": "bw3_stack/initial",
+      "response": {
+        "objects": [
+          {"name": "red", "type": "block"},
+          {"name": "blue", "type": "block"},
+          {"name": "green", "type": "block"}
+        ]
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "bw3_stack/initial",
+      "response": {
+        "grounded_predicates": [
+          {"predicate_type": "Clear", "x": {"name": "red"}},
+          {"predicate_type": "Clear", "x": {"name": "blue"}},
+          {"predicate_type": "Clear", "x": {"name": "green"}},
+          {"predicate_type": "Ontable", "x": {"name": "red"}},
+          {"predicate_type": "Ontable", "x": {"name": "blue"}},
+          {"predicate_type": "Ontable", "x": {"name": "green"}},
+          {"predicate_type": "Handempty"}
+        ]
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "bw3_stack/instruction",
+      "response": {
+        "grounded_predicates": [
+          {"predicate_type": "On", "x": {"name": "green"}, "y": {"name": "blue"}},
+          {"predicate_type": "On", "x": {"name": "red"}, "y": {"name": "green"}}
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "run_id": "20261210T014758Z_bw3_stack_live_grounded_problem_astar_s0_c999f1",
+  "timestamp_utc": "2026-12-10T01:48:20Z",
+  "result_type": "vlm_benchmark",
+  "scenario_id": "bw3_stack",
+  "seed": 0,
+  "upstream_commit": "2295f356c1f210bc63604053b253810cb714b963",
+  "config": {
+    "scenario_dir": "C:\\FH Wien\\MAI\\3-Semester\\Robotics in AI\\Projects\\symbolizer-task-planning\\scenarios\\bw3_stack",
+    "grounding_mode": "live",
+    "planning_mode": "grounded_problem",
+    "algorithm": "astar",
+    "budget": 2000,
+    "max_observations": 200,
+    "num_examples": 1,
+    "seed": 0,
+    "results_dir": null,
+    "replay_file": null,
+    "max_vlm_calls": 3,
+    "write_log": true
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "grounding_mode": "live",
+  "uses_ground_truth_grounding": false,
+  "grounding_provenance": "LIVE gemini-3.1-flash-lite via Gemini API free tier (AI-Studio key, vertexai=False, upstream GeminiClient temperature=0.2, no logprobs, no automatic retries)",
+  "initial_state": [
+    "(clear blue)",
+    "(clear green)",
+    "(clear red)",
+    "(handempty)",
+    "(ontable blue)",
+    "(ontable green)",
+    "(ontable red)"
+  ],
+  "goal_state": [
+    "(on green blue)",
+    "(on red green)"
+  ],
+  "predicted_objects": [
+    {
+      "name": "blue",
+      "type": "block"
+    },
+    {
+      "name": "green",
+      "type": "block"
+    },
+    {
+      "name": "red",
+      "type": "block"
+    }
+  ],
+  "predicted_initial_state": [
+    "(clear blue)",
+    "(clear green)",
+    "(clear red)",
+    "(handempty)",
+    "(ontable blue)",
+    "(ontable green)",
+    "(ontable red)"
+  ],
+  "predicted_goal": [
+    "(on green blue)",
+    "(on red green)"
+  ],
+  "grounding_eval": {
+    "initial_state": {
+      "exact_match": true,
+      "missing": [],
+      "extra": []
+    },
+    "goal": {
+      "exact_match": true,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "planning_mode": "grounded_problem",
+  "algorithm": "astar",
+  "budget": 2000,
+  "planning_time_s": 0.010521799995331094,
+  "search_count": 8,
+  "search_count_unit": "expansions",
+  "perception_calls": 0,
+  "grounding_calls": 3,
+  "vlm_calls": 3,
+  "vlm_model": "gemini-3.1-flash-lite",
+  "vlm_recording": "C:\\FH Wien\\MAI\\3-Semester\\Robotics in AI\\Projects\\symbolizer-task-planning\\results\\vlm\\recordings\\20261210T014758Z_bw3_stack_live_grounded_problem_astar_s0_c999f1.json",
+  "plan_found": true,
+  "plan": [
+    "(pick-up green)",
+    "(stack green blue)",
+    "(pick-up red)",
+    "(stack red green)"
+  ],
+  "plan_length": 4,
+  "execution_status": "succeeded",
+  "execution_success": true,
+  "goal_achieved": true,
+  "final_state": [
+    "(clear red)",
+    "(handempty)",
+    "(on green blue)",
+    "(on red green)",
+    "(ontable blue)"
+  ],
+  "failure_reason": null,
+  "execution": {
+    "status": "succeeded",
+    "steps_executed": 4,
+    "plan_length": 4,
+    "steps": [
+      {
+        "index": 0,
+        "action": "(pick-up green)",
+        "executed": true,
+        "atoms_after": [
+          "(clear blue)",
+          "(clear red)",
+          "(handfull)",
+          "(holding green)",
+          "(ontable blue)",
+          "(ontable red)"
+        ],
+        "error": null
+      },
+      {
+        "index": 1,
+        "action": "(stack green blue)",
+        "executed": true,
+        "atoms_after": [
+          "(clear green)",
+          "(clear red)",
+          "(handempty)",
+          "(on green blue)",
+          "(ontable blue)",
+          "(ontable red)"
+        ],
+        "error": null
+      },
+      {
+        "index": 2,
+        "action": "(pick-up red)",
+        "executed": true,
+        "atoms_after": [
+          "(clear green)",
+          "(handfull)",
+          "(holding red)",
+          "(on green blue)",
+          "(ontable blue)"
+        ],
+        "error": null
+      },
+      {
+        "index": 3,
+        "action": "(stack red green)",
+        "executed": true,
+        "atoms_after": [
+          "(clear red)",
+          "(handempty)",
+          "(on green blue)",
+          "(on red green)",
+          "(ontable blue)"
+        ],
+        "error": null
+      }
+    ],
+    "goal": {
+      "achieved": true,
+      "true_goal": [
+        "(on green blue)",
+        "(on red green)"
+      ],
+      "unsatisfied": []
+    },
+    "failure_reason": null
+  },
+  "grounding_trace": [
+    {
+      "stage": "objects",
+      "observation_id": "bw3_stack/initial",
+      "request": {
+        "n_messages": 3,
+        "final_prompt": "Analyze the image and retrieve all objects that match the following types: ('block', 'object'). \n<image_url>"
+      },
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "latency_s": 1.528,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 2272,
+        "completion_tokens": 78,
+        "total_tokens": 2350,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "bw3_stack/initial",
+      "request": {
+        "n_messages": 4,
+        "final_prompt": "Infer the current symbolic state from the image.\nGrounded objects (use these exact symbols, no renaming): [{'name': 'blue', 'type': 'block'}, {'name': 'green', 'type': 'block'}, {'name': 'red', 'type': 'block'}]\nAllowed predicate schemas: ['clear', 'handempty', 'handfull', 'holding', 'on', 'ontable']\nRules:\n1) Return the complete set of TRUE grounded predicates in the current state.\n2) Use only the provided grounded objects and allowed predicate schemas.\n3) Do not invent objects, predicates, aliases, or abbreviations.\n4) Do not include duplicates or contradictory facts.\n5) Be exhaustive: include all true relations, not only the most salient ones.\nReturn only JSON matching the required schema.\n<image_url>"
+      },
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "red"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "latency_s": 3.168,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 2685,
+        "completion_tokens": 234,
+        "total_tokens": 2919,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "bw3_stack/instruction",
+      "request": {
+        "n_messages": 3,
+        "final_prompt": "Given the following instructions:\nThe goal is: the green block should be on the blue block, the red block should be on the green block.\nIdentify the goal states as a set of grounded predicates..."
+      },
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "green"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "latency_s": 2.126,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 209,
+        "completion_tokens": 136,
+        "total_tokens": 345,
+        "cached_content_tokens": 0
+      }
+    }
+  ],
+  "grounded_problem_pddl": "(define (problem grounded_bw3_stack)\n  (:domain blocks_operator_actions)\n  (:objects\n    blue green red - block)\n  (:init\n    (clear blue)\n    (clear green)\n    (clear red)\n    (handempty)\n    (ontable blue)\n    (ontable green)\n    (ontable red))\n  (:goal\n    (and (on green blue) (on red green))))"
+}

@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- symbolizer-task-planning ---
+# Generated run outputs (offline development logs, observation images, native smoke logs).
+# Commit selected logs for the report explicitly (git add -f).
+results/offline/
+results/upstream_native/
+# Local Claude Code settings
+.claude/settings.local.json
+# Live VLM runs: per-run work dirs (images, upstream request logs) and the local usage ledger.
+# results/vlm/recordings/ and the run logs are kept (raw evidence for the report).
+results/vlm/runs/
+results/vlm/usage_ledger.json
+# Upstream's raw debug logs of live runs (contain base64 images, several MB);
+# the answers are kept in recording.json next to them.
+results/vlm/**/upstream_*.jsonl
+# Git Bash crash dumps
+*.stackdump
