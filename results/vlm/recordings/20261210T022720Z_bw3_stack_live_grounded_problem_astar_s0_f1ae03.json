@@ -1,0 +1,125 @@
+{
+  "source": "live_vlm",
+  "provenance": "RECORDED live responses of gemini-3.1-flash-lite (Gemini API free tier), scenario bw3_stack, num_examples=1",
+  "model": "gemini-3.1-flash-lite",
+  "created": "2026-12-10T02:27:21Z",
+  "responses": [
+    {
+      "stage": "objects",
+      "observation_id": "bw3_stack/initial",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:28:06Z",
+      "latency_s": 1.247,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 2272,
+        "completion_tokens": 78,
+        "total_tokens": 2350,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "bw3_stack/initial",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "red"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:28:11Z",
+      "latency_s": 1.655,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 2685,
+        "completion_tokens": 234,
+        "total_tokens": 2919,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "bw3_stack/initial",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:28:30Z",
+      "latency_s": 65.906,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 2272,
+        "completion_tokens": 78,
+        "total_tokens": 2350,
+        "cached_content_tokens": 0
+      }
+    }
+  ]
+}

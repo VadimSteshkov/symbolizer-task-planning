@@ -1,0 +1,3587 @@
+{
+  "source": "live_vlm",
+  "provenance": "RECORDED live responses of gemini-3.1-flash-lite (Gemini API free tier) on the upstream PDDLGym Blocksworld grounding samples, num_examples=5",
+  "model": "gemini-3.1-flash-lite",
+  "created": "2026-12-10T02:39:36Z",
+  "responses": [
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_1",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:39:48Z",
+      "latency_s": 2.4,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 100,
+        "total_tokens": 7028,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_1",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:40:00Z",
+      "latency_s": 2.545,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8263,
+        "completion_tokens": 250,
+        "total_tokens": 8513,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_1/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:40:10Z",
+      "latency_s": 0.795,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_2",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:40:23Z",
+      "latency_s": 2.973,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6944,
+        "completion_tokens": 100,
+        "total_tokens": 7044,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_2",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:40:36Z",
+      "latency_s": 2.978,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8361,
+        "completion_tokens": 267,
+        "total_tokens": 8628,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_2/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:40:50Z",
+      "latency_s": 4.82,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1087,
+        "completion_tokens": 196,
+        "total_tokens": 1283,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_3",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "grey",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:42:01Z",
+      "latency_s": 61.555,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 44,
+        "total_tokens": 6980,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_3",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "grey"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:42:14Z",
+      "latency_s": 1.555,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8317,
+        "completion_tokens": 266,
+        "total_tokens": 8583,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_3/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:42:26Z",
+      "latency_s": 1.234,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1019,
+        "completion_tokens": 196,
+        "total_tokens": 1215,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_4",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:42:41Z",
+      "latency_s": 4.708,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 100,
+        "total_tokens": 7028,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_4",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:43:11Z",
+      "latency_s": 19.976,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8249,
+        "completion_tokens": 284,
+        "total_tokens": 8533,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_4/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:43:21Z",
+      "latency_s": 1.993,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_5",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:43:48Z",
+      "latency_s": 18.793,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 52,
+        "total_tokens": 6980,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_5",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:43:58Z",
+      "latency_s": 1.35,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8287,
+        "completion_tokens": 98,
+        "total_tokens": 8385,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_1_sample_5/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:44:09Z",
+      "latency_s": 2.213,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_1",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:44:21Z",
+      "latency_s": 1.23,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 100,
+        "total_tokens": 7036,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_1",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:44:34Z",
+      "latency_s": 3.287,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8289,
+        "completion_tokens": 233,
+        "total_tokens": 8522,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_1/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:44:42Z",
+      "latency_s": 1.36,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1019,
+        "completion_tokens": 196,
+        "total_tokens": 1215,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_2",
+      "response": {
+        "objects": [
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          },
+          {
+            "name": "grey",
+            "type": "object"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:44:50Z",
+      "latency_s": 0.908,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 122,
+        "total_tokens": 7058,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_2",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:44:59Z",
+      "latency_s": 2.43,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8286,
+        "completion_tokens": 267,
+        "total_tokens": 8553,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_2/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:45:08Z",
+      "latency_s": 2.525,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1019,
+        "completion_tokens": 196,
+        "total_tokens": 1215,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_3",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:45:22Z",
+      "latency_s": 7.019,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 100,
+        "total_tokens": 7028,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_3",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:45:31Z",
+      "latency_s": 1.917,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8263,
+        "completion_tokens": 250,
+        "total_tokens": 8513,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_3/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:45:39Z",
+      "latency_s": 1.193,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_4",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:46:04Z",
+      "latency_s": 18.807,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 100,
+        "total_tokens": 7036,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_4",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:46:19Z",
+      "latency_s": 7.806,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8290,
+        "completion_tokens": 250,
+        "total_tokens": 8540,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_4/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:46:40Z",
+      "latency_s": 14.558,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1019,
+        "completion_tokens": 196,
+        "total_tokens": 1215,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_5",
+      "response": {
+        "objects": [
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:46:54Z",
+      "latency_s": 6.406,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 100,
+        "total_tokens": 7028,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_5",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:47:06Z",
+      "latency_s": 4.732,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8241,
+        "completion_tokens": 250,
+        "total_tokens": 8491,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_2_sample_5/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:47:14Z",
+      "latency_s": 2.465,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_1",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:47:21Z",
+      "latency_s": 1.347,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 100,
+        "total_tokens": 7028,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_1",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:47:38Z",
+      "latency_s": 9.181,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8272,
+        "completion_tokens": 267,
+        "total_tokens": 8539,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_1/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:47:45Z",
+      "latency_s": 1.042,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_2",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:47:55Z",
+      "latency_s": 3.843,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 100,
+        "total_tokens": 7036,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_2",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:48:04Z",
+      "latency_s": 1.862,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8297,
+        "completion_tokens": 250,
+        "total_tokens": 8547,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_2/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:48:12Z",
+      "latency_s": 1.072,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1019,
+        "completion_tokens": 196,
+        "total_tokens": 1215,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_3",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:48:24Z",
+      "latency_s": 6.157,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 36,
+        "total_tokens": 6964,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_3",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:48:34Z",
+      "latency_s": 2.885,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8248,
+        "completion_tokens": 250,
+        "total_tokens": 8498,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_3/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:48:43Z",
+      "latency_s": 1.015,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_4",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:48:51Z",
+      "latency_s": 0.922,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6920,
+        "completion_tokens": 100,
+        "total_tokens": 7020,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_4",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:49:02Z",
+      "latency_s": 3.578,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8230,
+        "completion_tokens": 284,
+        "total_tokens": 8514,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_4/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:49:18Z",
+      "latency_s": 7.676,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 883,
+        "completion_tokens": 196,
+        "total_tokens": 1079,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_5",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:49:27Z",
+      "latency_s": 1.474,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 100,
+        "total_tokens": 7028,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_5",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:49:39Z",
+      "latency_s": 1.293,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8265,
+        "completion_tokens": 267,
+        "total_tokens": 8532,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_3_sample_5/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:49:58Z",
+      "latency_s": 12.502,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_1",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:50:07Z",
+      "latency_s": 1.986,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 100,
+        "total_tokens": 7036,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_1",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:50:15Z",
+      "latency_s": 1.253,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8282,
+        "completion_tokens": 267,
+        "total_tokens": 8549,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_1/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:50:23Z",
+      "latency_s": 0.777,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1019,
+        "completion_tokens": 196,
+        "total_tokens": 1215,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_2",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:50:32Z",
+      "latency_s": 2.293,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6920,
+        "completion_tokens": 100,
+        "total_tokens": 7020,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_2",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:50:41Z",
+      "latency_s": 2.667,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8238,
+        "completion_tokens": 250,
+        "total_tokens": 8488,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_2/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:50:49Z",
+      "latency_s": 1.429,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 883,
+        "completion_tokens": 196,
+        "total_tokens": 1079,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_3",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:51:01Z",
+      "latency_s": 6.213,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 52,
+        "total_tokens": 6988,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_4",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:51:46Z",
+      "latency_s": 23.811,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6944,
+        "completion_tokens": 100,
+        "total_tokens": 7044,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_4",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:51:56Z",
+      "latency_s": 2.794,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8330,
+        "completion_tokens": 284,
+        "total_tokens": 8614,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_4/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:52:05Z",
+      "latency_s": 3.156,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1087,
+        "completion_tokens": 196,
+        "total_tokens": 1283,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_5",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:52:14Z",
+      "latency_s": 2.526,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 52,
+        "total_tokens": 6980,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_5",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:52:25Z",
+      "latency_s": 4.546,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8249,
+        "completion_tokens": 267,
+        "total_tokens": 8516,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_4_sample_5/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:52:32Z",
+      "latency_s": 1.032,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 951,
+        "completion_tokens": 196,
+        "total_tokens": 1147,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_1",
+      "response": {
+        "objects": [
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "grey",
+            "type": "block"
+          },
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:52:45Z",
+      "latency_s": 6.149,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6928,
+        "completion_tokens": 64,
+        "total_tokens": 6992,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_1",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "grey"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handfull"
+          },
+          {
+            "predicate_type": "Holding",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "grey"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:52:54Z",
+      "latency_s": 1.7,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8252,
+        "completion_tokens": 300,
+        "total_tokens": 8552,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_1/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "grey"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "grey"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:53:02Z",
+      "latency_s": 1.245,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 973,
+        "completion_tokens": 282,
+        "total_tokens": 1255,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_2",
+      "response": {
+        "objects": [
+          {
+            "name": "grey",
+            "type": "block"
+          },
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:53:12Z",
+      "latency_s": 3.108,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6936,
+        "completion_tokens": 122,
+        "total_tokens": 7058,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_2",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "grey"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "grey"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:53:44Z",
+      "latency_s": 24.902,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8279,
+        "completion_tokens": 351,
+        "total_tokens": 8630,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_2/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "grey"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "grey"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:53:52Z",
+      "latency_s": 1.877,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 1041,
+        "completion_tokens": 282,
+        "total_tokens": 1323,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_3",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          },
+          {
+            "name": "grey",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:54:04Z",
+      "latency_s": 5.595,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6920,
+        "completion_tokens": 122,
+        "total_tokens": 7042,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_3",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "grey"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "grey"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:54:23Z",
+      "latency_s": 11.044,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8211,
+        "completion_tokens": 317,
+        "total_tokens": 8528,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_3/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "grey"
+            },
+            "y": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "grey"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:54:39Z",
+      "latency_s": 8.351,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 905,
+        "completion_tokens": 282,
+        "total_tokens": 1187,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_4",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:54:48Z",
+      "latency_s": 2.446,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6920,
+        "completion_tokens": 100,
+        "total_tokens": 7020,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_4",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "green"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:54:57Z",
+      "latency_s": 1.216,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8208,
+        "completion_tokens": 267,
+        "total_tokens": 8475,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_4/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:55:05Z",
+      "latency_s": 1.361,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 905,
+        "completion_tokens": 179,
+        "total_tokens": 1084,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "objects",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_5",
+      "response": {
+        "objects": [
+          {
+            "name": "blue",
+            "type": "block"
+          },
+          {
+            "name": "green",
+            "type": "block"
+          },
+          {
+            "name": "red",
+            "type": "block"
+          },
+          {
+            "name": "yellow",
+            "type": "block"
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:55:15Z",
+      "latency_s": 3.991,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 6920,
+        "completion_tokens": 100,
+        "total_tokens": 7020,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "predicates",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_5",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "x": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Handempty"
+          },
+          {
+            "predicate_type": "On",
+            "x": {
+              "name": "red"
+            },
+            "y": {
+              "name": "yellow"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "blue"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "Ontable",
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:55:24Z",
+      "latency_s": 1.816,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 8223,
+        "completion_tokens": 284,
+        "total_tokens": 8507,
+        "cached_content_tokens": 0
+      }
+    },
+    {
+      "stage": "goal",
+      "observation_id": "pddlgym_grounding/pddlgym_blocks_problem_5_sample_5/instruction",
+      "response": {
+        "grounded_predicates": [
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "blue"
+            },
+            "y": {
+              "name": "green"
+            }
+          },
+          {
+            "predicate_type": "On",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            },
+            "y": {
+              "name": "red"
+            }
+          },
+          {
+            "predicate_type": "Clear",
+            "is_negated": false,
+            "x": {
+              "name": "yellow"
+            }
+          }
+        ]
+      },
+      "model": "gemini-3.1-flash-lite",
+      "timestamp_utc": "2026-12-10T02:55:33Z",
+      "latency_s": 1.03,
+      "usage": {
+        "available": true,
+        "prompt_tokens": 905,
+        "completion_tokens": 179,
+        "total_tokens": 1084,
+        "cached_content_tokens": 0
+      }
+    }
+  ]
+}

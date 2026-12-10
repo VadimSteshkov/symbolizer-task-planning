@@ -1,0 +1,10 @@
+{
+  "id": "bw3_stack",
+  "description": "Three cubes (A=red, B=blue, C=green) start separately on the table; build the tower blue (bottom) - green - red (top).",
+  "domain_file": "upstream:experiments/data/pddlgym_grounding/blocks/domain.pddl",
+  "problem_file": "problem.pddl",
+  "instruction": "The goal is: the green block should be on the blue block, the red block should be on the green block.",
+  "cube_labels": {"red": "A", "blue": "B", "green": "C"},
+  "grounding_domain_name": "blocks",
+  "replay_file": "replay_responses.json"
+}
